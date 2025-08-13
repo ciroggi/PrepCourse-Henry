@@ -1,2 +1,1 @@
-# PrepCourse-Henry
-Repositorio prueba del Modulo 0.
+Este proyecto es una prueba de como crear y clonar un repositorio desde github a mi escritorio local
